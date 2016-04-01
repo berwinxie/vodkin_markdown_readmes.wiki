@@ -38,6 +38,6 @@ In order to load in tracks, we must have files with the extension '.vcf' or '.ba
 4. Press open
 5. If a dialog appears that says an index needs to be made, press "OK"
     * this only pops up the first time you open a '.vcf' or '.bam' file
-    ![Create an index](img/index.png "Dialog informing that an index must be made")
+    ![Create an index](https://github.com/berwinxie/vodkin_markdown_readmes.wiki/tutorials/img/index.png "Dialog informing that an index must be made")
 
 Your browser should now display the track you loaded in on the top half of the browser!
