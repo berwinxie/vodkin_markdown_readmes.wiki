@@ -1,11 +1,17 @@
 # SAM section extractor
 
 - @author: berwin
-- @date: 03/04/16
+- @date: 04/05/16
 
 This program is for taking a large sam file of a library run against the whole genome and extracting certain components of it that we want, using certain parameters.
 
 Currently, the directory of the large (100+ GB) is hard coded into the program 'sam_finder.py', but can later be abstracted to an interface. 
+
+Added:
+```
+python extract_chr.py [Which Chr#]
+```
+This takes in the input file defined in the code and extracted just that one chromosome. This allows us to pull out multiple segments without having to go through the whole SAM file each time.
 
 The inputs:
 ```
