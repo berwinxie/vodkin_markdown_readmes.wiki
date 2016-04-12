@@ -9,17 +9,17 @@ Currently, the directory of the large (100+ GB) is hard coded into the program '
 
 Added:
 ```
-python extract_chr.py [Which Chr#]
+python extract_chr.py [Which Chr#] [input file] [output dir]
 ```
 This takes in the input file defined in the code and extracted just that one chromosome. This allows us to pull out multiple segments without having to go through the whole SAM file each time.
 
 The inputs:
 ```
-python sam_finder.py [Which Chr#] [Lower bound] [Upper bound]
+python sam_finder.py [Which Chr#] [Lower bound] [Upper bound] [input file] [output file]
 ```
 Example:
 ```
-python sam_finder.py Chr11 26341722 26387787  
+python sam_finder.py Chr11 26341722 26387787 G011_G012_UC18a_Chr11_extracted.sam Chr11_G011_G012_extracted_26341722_to_26387787.sam 
 ```
 
 The way the program works is that it iterates through each line of the sam file doing either two things:
