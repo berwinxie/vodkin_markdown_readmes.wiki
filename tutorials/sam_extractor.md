@@ -3,6 +3,12 @@
 - @author: berwin
 - @date: 04/05/16
 
+```
+Note:
+These files will be backed up on the Browser Files backup drive, so if you ever need to get the raw .sam file for a particular library/chromosome/region, check if it has already been extracted before.
+```
+
+
 This program is for taking a large sam file of a library run against the whole genome and extracting certain components of it that we want, using certain parameters.
 
 Currently, the directory of the large (100+ GB) is hard coded into the program 'sam_finder.py', but can later be abstracted to an interface. 
