@@ -5,7 +5,7 @@
 
 ---
 Note:
-These files will be backed up on the Browser Files backup drive, so if you ever need to get the raw .sam file for a particular library/chromosome/region, check if it has already been extracted before.
+These files will be stored on the middle computer's hard drive (in Genomic_Data folder) , so if you ever need to get the raw .sam file for a particular library/chromosome/region, check if it has already been extracted before.
 ---
 
 
