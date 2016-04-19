@@ -1,13 +1,12 @@
 # SAM section extractor
 
+- It takes about **2 minutes per gigabyte** when we are reading from an external hard drive
 - @author: berwin
 - @date: 04/05/16
 
 ---
 Note:
 These files will be stored on the middle computer's hard drive (in Genomic_Data folder) , so if you ever need to get the raw .sam file for a particular library/chromosome/region, check if it has already been extracted before.
-
-It takes about **2 minutes per gigabyte** when we are reading from an external hard drive
 ---
 
 
