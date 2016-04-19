@@ -6,12 +6,12 @@
 ---
 Note:
 These files will be stored on the middle computer's hard drive (in Genomic_Data folder) , so if you ever need to get the raw .sam file for a particular library/chromosome/region, check if it has already been extracted before.
+
+It takes about **2 minutes per gigabyte** when we are reading from an external hard drive
 ---
 
 
 This program is for taking a large sam file of a library run against the whole genome and extracting certain components of it that we want, using certain parameters.
-
-Currently, the directory of the large (100+ GB) is hard coded into the program 'sam_finder.py', but can later be abstracted to an interface. 
 
 Added:
 ```
