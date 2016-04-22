@@ -1,7 +1,15 @@
 # Read Position Grapher 
-This grapher is intended to take a bowtie .albwt file and graph the hits within a certain subregion
+This grapher is intended to take a bowtie .albwt file and graph the hits within a certain subregion.
+
+In this case, we are looking at a particular subregion: (48862 to 67767)
 ![pos read image](graphers/img/pos_read.png)
 
+## How to run
+
+Prepare a folder or file of bowtie format, which looks like this:
+|HWI-EAS385:1:1:61:873#0/1|+|BAC77G7-a|16076|GAGCATATGCTTGAAGATTCAAACATAGACAAGTTTAACCCTTCAAGGTGAACATTTGCTTGGTACACAT|0|	
+|HWI-EAS385:1:1:386:512#0/1|+|BAC77G7-a|121175|GAGGCCTATTGGCAAAGATGGCATCATGAGTTTTCATAATCTCTTTGGCAATATCTGCTGAAGAGACTAT|0|	
+|HWI-EAS385:1:1:438:1562#0/1|+|BAC77G7-a|48951|GTGCCAAGTCCATTTTCTATTGATTTCTTCCTCATTTGATCCAAGATGAATAGCACACATGCACTTGACA|1|	
 
 Bash script to run the program on all .albwt files inside a folder
 ```
