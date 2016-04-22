@@ -29,3 +29,16 @@ python position_graph_without_sorted.py bowtiefile.albwt
 
 
 ## How it works
+
+First we create a variable 'subseq_range' that is a list of positions from the start of the subseq to the end of the subseq.
+
+This program works by iterating through the lines of the .albwt file and looks at a few columns:
+1. position
+2. direction
+
+Every time we have a position, we check if it already exists in our x_axis hash, if it does, then we increment the value at that key. If it doesn't exist, we create that key-value pair, initialized at 1.
+- We do the same for x_axis_pos and x_axis_neg but with an additional check of direction
+
+Now, we iterate through all the positions in 'subseq_range' and check if each position is a key in x_axis_*. If it is, then we append it to y_axis_*, if not, we append 0 or a garbage value to y_axis_*
+
+Now, we can set x_axis_* to 'subseq_range' to get our two lists (per type) to graph
