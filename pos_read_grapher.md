@@ -19,10 +19,10 @@ Bash script to run the program on all .albwt files inside a folder
 ./graphall.sh
 ```
 
-This will iterate through all the .albwt files in the folder specified in the program, which you can change if needed. It will output the graphs inside of the folder of the graphing program
+This will iterate through all the .albwt files in the folder specified in the program, which you can change if needed. It will output the graphs inside of the folder of the graphing program using the following code
 
 ```
-for file in /media/vodkinlab/Data/Dropbox/BX/16_data_for_all_libraries/all_bowties/*.albwt; 
+for file in /media/vodkinlab/Data/Dropbox/BX/16_data_for_all_libraries/all_bowties/*.albwt; # change this line to change directory of bowties
 do 
     python position_graph_without_sorted.py "$file"; 
 done
