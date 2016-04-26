@@ -16,6 +16,12 @@ Prepare a folder or file of bowtie format, which looks like this without the hea
 
 Bash script to run the program on all .albwt files inside a folder
 ```
+./graphall.sh
+```
+
+This will iterate through all the .albwt files in the folder specified in the program, which you can change if needed. It will output the graphs inside of the folder of the graphing program
+
+```
 for file in /media/vodkinlab/Data/Dropbox/BX/16_data_for_all_libraries/all_bowties/*.albwt; 
 do 
     python position_graph_without_sorted.py "$file"; 
