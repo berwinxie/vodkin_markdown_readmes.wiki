@@ -8,6 +8,8 @@ This tutorial will guide you through how to convert a single SAM file into compo
 
 Check that SAMtoVCF.sh is in the **/media/vodkinlab/Data/lab_scripts/latest** folder. This allows us to call it from any location.
 
+If you can't find it there, there is a work around in the next section. (you can also find this program in Dropbox/AK/Genomic_Data/Pipeline/GenomicDataPipeline_v3.0.1/SAMtoVCF.sh
+
 ## Running
 
 If it isn't, you can just type
