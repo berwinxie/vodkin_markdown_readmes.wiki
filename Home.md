@@ -16,3 +16,4 @@ Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
     - Trying to use Bowtie1 instead of Bowtie2 to use in the browser
 - [Extracting from SAM files](sam_extractor)
     - Extracting a section low/hi from a large SAM file
+- [Converting SAM to Browser Files](Converting-SAM-to-Browser-Files)
