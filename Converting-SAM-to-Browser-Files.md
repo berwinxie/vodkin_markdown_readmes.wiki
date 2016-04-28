@@ -8,6 +8,8 @@ This tutorial will guide you through how to convert a single SAM file into compo
 
 Check that SAMtoVCF.sh is in the **/media/vodkinlab/Data/lab_scripts/latest** folder. This allows us to call it from any location.
 
+## Running
+
 If it isn't, you can just type
 
     /media/vodkinlab/Data/lab_scripts/latest/SAMtoVCF.sh [fasta file] [SAM files]
