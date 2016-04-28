@@ -1,7 +1,3 @@
-# Program Readmes
-- @date 03/31/16
-- @author berwin
-
 These are my readmes for programs in my Dropbox folder (/Dropbox/BX) where all programs are prefixed by a number
 ### Graphing Programs
 Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
