@@ -9,6 +9,7 @@ Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
 ### Tutorials
 - [How to use the Autobowtie](autobowtie)
 - [Using the IGV Browser](igv_browser)
+    - [Using the IGV Browser - Extended](Using-the-IGV-Browser---Detailed)
 - [Paired ends test](paired_ends_test)
     - Trying to use Bowtie1 instead of Bowtie2 to use in the browser
 - [Extracting from SAM files](sam_extractor)
