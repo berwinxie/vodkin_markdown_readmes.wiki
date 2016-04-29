@@ -7,6 +7,7 @@ Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
 - [SRNA_position_grapher](SRNA_position_grapher)
 
 ### Tutorials
+- [How to use the Autobowtie](autobowtie)
 - [Using the IGV Browser](igv_browser)
 - [Paired ends test](paired_ends_test)
     - Trying to use Bowtie1 instead of Bowtie2 to use in the browser
