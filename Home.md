@@ -1,7 +1,7 @@
 These are my readmes for programs in my Dropbox folder (/Dropbox/BX) where all programs are prefixed by a number
 ### Graphing Programs
 Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
-- [bac_Grapher](bac_grapher)
+- [Position Grapher based on read counts - bac_Grapher](bac_grapher)
 - [bowtie_graph_maker](bowtie_graph_maker)
 - [pos_read_grapher](pos_read_grapher)
 - [SRNA_position_grapher](SRNA_position_grapher)
