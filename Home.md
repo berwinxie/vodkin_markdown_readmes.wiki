@@ -15,3 +15,7 @@ Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
 - [Extracting from SAM files](sam_extractor)
     - Extracting a section low/hi from a large SAM file
 - [Converting SAM to Browser Files](Converting-SAM-to-Browser-Files)
+
+### Process Flows
+- Taking RNASeq data and displaying it in the browser in TDF format
+    - [Create Bowties](autobowtie) &#8594; [Converting SAM to Browser Files](Converting-SAM-to-Browser-Files) &#8594; [Convert .sorted.bam to .TDF](Using-the-IGV-Browser---Detailed)
