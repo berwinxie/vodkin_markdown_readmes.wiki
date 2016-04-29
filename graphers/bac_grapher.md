@@ -64,6 +64,21 @@ To make normalized graphs in excel, run
     
 This will output a file called 'out_compiled.csv' which you can then use the data to make a line graph and make a new sheet to normalize the data in whatever way you desire
 
+#### Normalizing by hand
+
+We will have to take read counts to help us normalize the raw data that is spit out by the problem. Here's an outline of how the normalization is done
+- Normalization:
+    - RPKML:
+        - Normalization to total reads in the library and size of the region: Reads per kilobase per million total reads in library: RPKML
+        - size of the region in kilobases can be found in the file: raw libraries counts(Look in the protocol folder for this)
+        - Number of hits to the fragment region/{size of the region in kilobases x total reads in the RNASeq library)
+        - Hypothetical gene is 1322 nucleotides or 1.322 kb
+        - R126 is 41.0 million total reads with 275 hits to the hypothetical gene region
+        - RPKM for the hypothetical gene is 275/(1.322x41) or 275/54.202 = 5.07
+        - For R127 = 425/(1.322x46) = 425/60.81 = 6.99
+
+What you will have to do is take the read counts from the file, transpose it, then put it in the output file as a bottom row. We can write Excel/Libre Calc formulas to use it in the normalization. Once that's done, make sure to save everything as numbers (instead of the formulas) and then delete the row with the read counts so the position grapher doesn't get confused.
+
 ### Data cleaning
 
 One thing you may have to do is sort the data that is outputted from the hits file generator. The libraries may come out of order when you run the gethits.py > compilehits.py
