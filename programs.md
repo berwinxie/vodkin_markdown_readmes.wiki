@@ -19,9 +19,7 @@ The numbers are associated with the number prepending each program in `Dropbox/B
 ####29. Glyma Search RNASeq Bowtie
 
     - Takes in a bowtie file on the whole genome (usually 20+GB) and a list of models to extract from that bowtie, this program will return files that correspond to each model listed and the lines that match that model in the bowtie for the genome
-
     - The project name you choose will create a folder in the output folder that is of the same name. In there, if there are any models that weren't found, they will be listed in a filed with `notfound` in the name. 
-
     - Any models that were found in the Bowtie source file will have their own file that is [projectname_modelname_date_extracted] as its name
 
 ## Scripts
