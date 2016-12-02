@@ -3,6 +3,9 @@
 - @author berwin
 
 These are my readmes for programs in my Dropbox folder (/Dropbox/BX) where all programs are prefixed by a number
+
+### [List of programs and their descriptions](programs)
+
 ### Graphing Programs
 Found in (/Dropbox/BX/12_GRAPHING_PROGRAMS)
 - [bac_Grapher](bac_grapher)
