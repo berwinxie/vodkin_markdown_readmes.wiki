@@ -1,4 +1,3 @@
-# Program List
 This is a list of scripts and programs that have been created by Berwin Xie for the Vodkin lab. Its existence is in order to keep track of what scripts and programs we have made already and keep track of what each one is for.
 
 The numbers are associated with the number prepending each program in `Dropbox/BX/`
